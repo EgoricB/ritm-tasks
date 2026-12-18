@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" fill="none">
+<defs>
+<linearGradient id="sky" x2="0.9" y2="0.25"><stop stop-color="#ebe7ff" stop-opacity="0"/><stop offset="1" stop-color="#c5bbff"/></linearGradient>
+<linearGradient id="ridge" x2=".8" y2=".75"><stop stop-color="#b3a5fc"/><stop offset="1" stop-color="#8062e0"/></linearGradient>
+<linearGradient id="land" x2=".8" y2=".5"><stop stop-color="#9278f9"/><stop offset="1" stop-color="#5736bb"/></linearGradient>
+<path id="pine" d="M0 0l-7 22h3l-7 18h4l-7 17h12v10h4V57h12L7 40h4L4 22h3z" fill="#402994"/>
+</defs>
+<defs>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="white" stop-opacity="0"/><stop offset=".42" stop-color="white"/></linearGradient>
+<mask id="blend"><path fill="url(#fade)" d="M0 0h640v220H0z"/></mask>
+</defs>
+<path mask="url(#blend)" fill="url(#sky)" d="M0 0h640v220H0z"/>
+<circle cx="426" cy="96" r="52" fill="#ffe5b6"/>
+<path fill="#fff" opacity=".64" d="M265 70q5-10 21-9c4-17 33-21 42 0q20-2 23 9zm245-25q3-8 13-7c4-11 21-13 25 0q12-1 16 7z"/>
+<path stroke="#5742ac" stroke-width="2.4" stroke-linecap="round" d="M342 34q7-1 10 5 4-7 11-7m8 17q5-1 8 3 3-5 8-5M226 92q5-1 8 3 3-5 8-5"/>
+<path fill="#b3a4fa" d="M78 220Q233 153 300 110c40-25 46 3 95 17L522 78l53 39 65-48v151z"/>
+<path fill="url(#ridge)" d="M37 220c155-17 215-122 360-79L530 93 640 123v97z"/>
+<path d="M498 87V26" stroke="#483584" stroke-width="3"/>
+<path d="M499 27c17-10 26 10 46 2l-6 11 5 10c-21 8-31-11-45-2z" fill="#ff705b"/>
+<path fill="url(#land)" d="M178 220C329 204 427 83 495 82c51-2 62 65 145 70v68z"/>
+<path d="M494 85C417 115 544 104 470 132S327 160 398 174s38 29-34 46" stroke="#fff5df" stroke-width="3.5" stroke-dasharray="4 9" stroke-linecap="round"/>
+<circle cx="475" cy="130" r="6" fill="#ff785c" stroke="white" stroke-width="3"/>
+<path d="M430 220q149-41 210-107v107z" fill="#402994"/>
+<use href="#pine" transform="translate(568 123) scale(.8)"/><use href="#pine" transform="translate(596 71) scale(1.38)"/><use href="#pine" transform="translate(626 97) scale(.8)"/>
+<path d="M0 220q166-73 320 0z" fill="#a898fc"/>
+<path d="M138 220q79-43 203 0z" fill="#7960db"/>
+</svg>

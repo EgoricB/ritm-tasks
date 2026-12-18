@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ритм — мои задачи</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><nav>
+<strong><svg width="37" height="32" viewBox="0 0 37 32" aria-hidden="true"><path d="M5 22L12 9M15 27L27 5M28 23l4-8" stroke="#7955f4" stroke-width="8" stroke-linecap="round"/></svg>Ритм</strong>
+<button id="help" aria-label="Горячие клавиши" title="Горячие клавиши" data-i="keys"></button>
+<button id="theme" aria-label="Сменить тему" title="Сменить тему"></button>
+</nav></header>
+<main>
+<section class="hero">
+<div id="today"></div><h1>Мои задачи</h1>
+<div id="stats" aria-live="polite"></div><progress id="progress" aria-label="Выполнено"></progress>
+</section>
+<p id="warning" role="alert" hidden></p>
+<form id="add">
+<input id="title" placeholder="Что нужно сделать?" aria-label="Новая задача" maxlength="160" autocomplete="off" required>
+<button type="button" id="schedule" title="Срок и приоритет" aria-label="Срок и приоритет" data-i="calendar"></button>
+<button class="primary" aria-label="Добавить задачу"><span data-i="plus"></span><span class="wide">Добавить</span></button>
+</form>
+<div class="tools">
+<div id="filters"><button data-mode="all">Все <b></b></button><button data-mode="open">В работе <b></b></button><button data-mode="done">Готово <b></b></button></div>
+<button id="find" aria-label="Поиск" title="Поиск" data-i="search"></button>
+<label class="sort" title="Сортировка"><span data-i="sort"></span><select id="sort" aria-label="Сортировка"><option value="new">Сначала новые</option><option value="date">По сроку</option><option value="star">Важные сверху</option><option value="old">Сначала старые</option></select></label>
+</div>
+<input hidden id="search" type="search" aria-label="Найти задачу" placeholder="Поиск по задачам" autocomplete="off">
+<ul id="list"></ul>
+<div id="empty" hidden><span data-i="check"></span><h2></h2><button></button></div>
+<footer><span id="saved"></span><button id="examples">Убрать примеры</button><button id="clear">Очистить готовые</button></footer>
+</main>
+<dialog id="editor" aria-labelledby="heading">
+<form id="details">
+<h2 id="heading">Параметры задачи</h2>
+<label id="label">Название<input id="name" maxlength="160" autocomplete="off"></label>
+<label>Срок<input id="due" type="date" max="9999-12-31"></label>
+<div class="days"><button type="button" id="now">Сегодня</button><button type="button" id="next">Завтра</button><button type="button" id="none">Без срока</button></div>
+<label class="importance"><input id="important" type="checkbox"> Важная задача</label>
+<div class="actions"><button type="button" id="cancel">Отмена</button><button class="primary" id="apply">Сохранить</button></div>
+</form></dialog>
+<dialog id="shortcuts" aria-label="Горячие клавиши">
+<h2>Горячие клавиши</h2>
+<p><kbd>N</kbd> Новая задача</p><p><kbd>/</kbd> Поиск</p><p><kbd>Esc</kbd> Закрыть окно или поиск</p><p><kbd>Ctrl / ⌘ + Z</kbd> Отменить удаление</p>
+<form method="dialog"><button class="primary">Понятно</button></form></dialog>
+<div id="notice" hidden><span role="status" id="message"></span><button id="undo">Отменить</button></div>
+</body></html>
